@@ -12,7 +12,7 @@ Research Interests
 - Statistical Learning Theory
 - Differential Privacy
 - Algorithmic Stability
-- LLM Post-Training
+- LLM Inference
 
 
 
@@ -21,11 +21,11 @@ Publications
 \* for equal contribution, \# for correspondence
 
 
-- [Locally Private Nonparametric Contextual Multi-armed Bandits with Transfer Learning](https://arxiv.org/abs/2503.08098). *JASA 2026*.<br>
+- [Locally Private Nonparametric Contextual Multi-armed Bandits with Transfer Learning](https://doi.org/10.1080/01621459.2026.2721731). *JASA 2026*. [arXiv](https://arxiv.org/abs/2503.08098).<br>
 **Yuheng Ma**, Feiyu Jiang, Zifeng Zhao, Hanfang Yang, Yi Yu.
-- [Locally Private Estimation with Public Features](https://openreview.net/forum?id=4fhFayxBO5&referrer=%5BAuthor%20Console%5D(%2Fgroup%3Fid%3Daistats.org%2FAISTATS%2F2025%2FConference%2FAuthors%23your-submissions)). *JMLR 2026, short version at AISTATS 2025*.<br>
-**Yuheng Ma**, Ke Jia, Hanfang Yang.
-- [Feature Bagging Provides Stability](https://icml.cc/virtual/2026/poster/63336). *ICML 2026*.<br>
+- [Locally Private Estimation with Public Features](https://www.jmlr.org/papers/v27/25-1896.html). *JMLR 27(183):1–58, 2026; short version at AISTATS 2025*. [Code](https://github.com/Karlmyh/LDP-PublicFeatures).<br>
+**Yuheng Ma**, Hanfang Yang, Ke Jia.
+- [Feature Bagging Provides Stability](https://proceedings.mlr.press/v306/ma26af.html). *ICML 2026*.<br>
 **Yuheng Ma**, Qiang Sun.
 - [PrAda-GAN: A Private Adaptive Generative Adversarial Network with Bayes Network Structure](https://ojs.aaai.org/index.php/AAAI/article/view/39382). *AAAI 2026*.<br>
 Ke Jia\*, **Yuheng Ma\***, Yang Li, Feifei Wang.
@@ -52,6 +52,12 @@ Working Papers
 ---
 
 
+- [Black-Box Test-Time Personalization: Optimality and Collaboration](https://arxiv.org/abs/2611.40278). *arXiv 2026*.<br>
+**Yuheng Ma**, Feiyu Jiang, Zifeng Zhao, Yi Yu.
+- [On the Limits of Sparse Linear Model with Shuffled Differential Privacy](https://arxiv.org/abs/2610.32822). *arXiv 2026*.<br>
+Yan Zhang, Jiong Tuo, Meng Ding, **Yuheng Ma**, Di Wang.
+- [Learning to Refer: Inference-Time Collaboration in Decentralized Federated Learning](https://arxiv.org/abs/2610.26800). *arXiv 2026*.<br>
+**Yuheng Ma**, Chendi Wang, Qiong Zhang.
 - Feature-Subsampled and Shared-Embedding Ensemble Networks for Uplift Modeling.<br>
 Shaofan Liu, Shikai Luo, **Yuheng Ma**, Xvdong Zheng, Qiang Sun.
 
@@ -60,7 +66,7 @@ Services
 ---
 \* for outstanding reviewer
 
-Conference reviewer: ICML (2024, 2025, 2026\*), NeurIPS (2024\*, 2025, 2026), AAAI (2025, 2026), ICLR (2025, 2026), AISTATS (2025, 2026).<br>
+Area Chair and Reviewers for: ICML (2024, 2025, 2026\*), NeurIPS (2024\*, 2025, 2026), AAAI (2025, 2026), ICLR (2025, 2026, 2027), AISTATS (2025, 2026, 2027).<br>
 Journal reviewer: JMLR, Biometrika, Bernoulli, JBES, TMLR.
 
 
