@@ -21,9 +21,9 @@ Publications
 \* for equal contribution, \# for correspondence
 
 
-- [Locally Private Nonparametric Contextual Multi-armed Bandits with Transfer Learning](https://doi.org/10.1080/01621459.2026.2721731). *JASA 2026*. [arXiv](https://arxiv.org/abs/2503.08098).<br>
+- [Locally Private Nonparametric Contextual Multi-armed Bandits with Transfer Learning](https://doi.org/10.1080/01621459.2026.2721731). *JASA 2026*.<br>
 **Yuheng Ma**, Feiyu Jiang, Zifeng Zhao, Hanfang Yang, Yi Yu.
-- [Locally Private Estimation with Public Features](https://www.jmlr.org/papers/v27/25-1896.html). *JMLR 27(183):1–58, 2026; short version at AISTATS 2025*. [Code](https://github.com/Karlmyh/LDP-PublicFeatures).<br>
+- [Locally Private Estimation with Public Features](https://www.jmlr.org/papers/v27/25-1896.html). *JMLR 2026, short version at AISTATS 2025*.<br>
 **Yuheng Ma**, Hanfang Yang, Ke Jia.
 - [Feature Bagging Provides Stability](https://proceedings.mlr.press/v306/ma26af.html). *ICML 2026*.<br>
 **Yuheng Ma**, Qiang Sun.
@@ -52,12 +52,14 @@ Working Papers
 ---
 
 
-- [Black-Box Test-Time Personalization: Optimality and Collaboration](https://arxiv.org/abs/2611.40278). *arXiv 2026*.<br>
+- [Black-Box Test-Time Personalization: Optimality and Collaboration](https://arxiv.org/abs/2611.40278).<br>
 **Yuheng Ma**, Feiyu Jiang, Zifeng Zhao, Yi Yu.
-- [On the Limits of Sparse Linear Model with Shuffled Differential Privacy](https://arxiv.org/abs/2610.32822). *arXiv 2026*.<br>
+- [On the Limits of Sparse Linear Model with Shuffled Differential Privacy](https://arxiv.org/abs/2610.32822).<br>
 Yan Zhang, Jiong Tuo, Meng Ding, **Yuheng Ma**, Di Wang.
-- [Learning to Refer: Inference-Time Collaboration in Decentralized Federated Learning](https://arxiv.org/abs/2610.26800). *arXiv 2026*.<br>
+- [Learning to Refer: Inference-Time Collaboration in Decentralized Federated Learning](https://arxiv.org/abs/2610.26800).<br>
 **Yuheng Ma**, Chendi Wang, Qiong Zhang.
+- FedCov: Privacy-Preserving Federated Covariance Estimation under Heterogeneous Local Constraints.<br>
+Yicheng Li, **Yuheng Ma**.
 - Feature-Subsampled and Shared-Embedding Ensemble Networks for Uplift Modeling.<br>
 Shaofan Liu, Shikai Luo, **Yuheng Ma**, Xvdong Zheng, Qiang Sun.
 
