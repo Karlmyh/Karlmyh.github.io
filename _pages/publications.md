@@ -9,10 +9,9 @@ author_profile: true
 Research Interests
 ---
 
-- Statistical Learning Theory
 - Differential Privacy
-- Algorithmic Stability
-- LLM Inference
+- Stability
+- Inference
 
 
 
