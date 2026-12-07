@@ -11,7 +11,7 @@ Research Interests
 
 - Differential Privacy
 - Stability
-- Inference
+- LLM Inference
 
 
 
