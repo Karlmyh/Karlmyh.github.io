@@ -68,7 +68,7 @@ Services
 \* for outstanding reviewer
 
 Area Chair and Reviewers for: ICML (2024, 2025, 2026\*), NeurIPS (2024\*, 2025, 2026), AAAI (2025, 2026), ICLR (2025, 2026, 2027), AISTATS (2025, 2026, 2027).<br>
-Journal reviewer: JMLR, Biometrika, Bernoulli, JBES, TMLR.
+Journal reviewer: JMLR, Biometrika, Bernoulli, JBES, TMLR, Statistics and Computing.
 
 
 Honors
