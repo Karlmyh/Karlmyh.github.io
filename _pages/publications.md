@@ -52,7 +52,7 @@ Working Papers
 
 
 - [Value Before Disclosure: Data Valuation under Local Differential Privacy](https://arxiv.org/abs/2612.20504).<br>
-Hongyue Wang, Hanfang Yang\*\#, **Yuheng Ma**\*\#.
+Hongyue Wang, Hanfang Yang\#, **Yuheng Ma**\#.
 - [Black-Box Test-Time Personalization: Optimality and Collaboration](https://arxiv.org/abs/2611.40278).<br>
 **Yuheng Ma**, Feiyu Jiang, Zifeng Zhao, Yi Yu.
 - [On the Limits of Sparse Linear Model with Shuffled Differential Privacy](https://arxiv.org/abs/2610.32822).<br>
@@ -60,7 +60,7 @@ Yan Zhang, Jiong Tuo, Meng Ding, **Yuheng Ma**, Di Wang.
 - [Learning to Refer: Inference-Time Collaboration in Decentralized Federated Learning](https://arxiv.org/abs/2610.26800).<br>
 **Yuheng Ma**, Chendi Wang, Qiong Zhang.
 - FedCov: Privacy-Preserving Federated Covariance Estimation under Heterogeneous Local Constraints.<br>
-Yicheng Li, **Yuheng Ma**.
+Yicheng Li, **Yuheng Ma**\#.
 - Feature-Subsampled and Shared-Embedding Ensemble Networks for Uplift Modeling.<br>
 Shaofan Liu, Shikai Luo, **Yuheng Ma**, Xvdong Zheng, Qiang Sun.
 
