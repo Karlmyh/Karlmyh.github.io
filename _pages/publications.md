@@ -51,6 +51,8 @@ Working Papers
 ---
 
 
+- [AstralCache: Semantic Caching via Answer Selection and Trusted Reuse with Adaptive Learning](https://arxiv.org/abs/2612.26411).<br>
+Hongyue Wang, Hanfang Yang\#, **Yuheng Ma**\#.
 - [Value Before Disclosure: Data Valuation under Local Differential Privacy](https://arxiv.org/abs/2612.20504).<br>
 Hongyue Wang, Hanfang Yang\#, **Yuheng Ma**\#.
 - [Black-Box Test-Time Personalization: Optimality and Collaboration](https://arxiv.org/abs/2611.40278).<br>
